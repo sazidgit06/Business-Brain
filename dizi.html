@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>
+    Project - dizi
+  </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&display=swap" rel="stylesheet">
+  <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+  <link rel='stylesheet'
+    href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'>
+  <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-thin-rounded/css/uicons-thin-rounded.css'>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Nav bar section -->
+  <div class="bg-white text-purple-900 py-2 hidden lg:block" id="nav1">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-end space-x-6">
+      <a href="tel:+8801533334444" class="flex items-center hover:text-purple-500 transition">
+        <i class="fi fi-sr-phone-call mr-2"></i>
+        <span>015 3333 4444</span>
+      </a>
+      <a href="tel:+8801544445555" class="flex items-center hover:text-purple-500 transition">
+        <i class="fi fi-sr-phone-call mr-2"></i>
+        <span>015 4444 5555</span>
+      </a>
+      <div class="flex items-center">
+        <i class="fi fi-rs-globe mr-2"></i>
+        <span>BGD</span>
+      </div>
+    </div>
+  </div>
+</div>
+  <nav class="bg-white shadow-sm p-4 flex justify-between items-center sticky top-0 z-50">
+
+    <div class="logo">
+      <img src="./assets/logo.png" class="h-10 w-auto" alt="logo">
+    </div>
+
+    <div class="hidden md:flex items-center space-x-6">
+      <a href="#hero" class="text-gray-800 hover:text-purple-700 font-medium transition duration-300">হোম</a>
+      <a href="#pricing" class="text-gray-800 hover:text-purple-700 font-medium transition duration-300">প্যাকেজ
+        সমূহ</a>
+      <a href="#contact" class="text-gray-800 hover:text-purple-700 font-medium transition duration-300">যোগাযোগ</a>
+      <a href="#form" id="login-button"
+        class="text-white bg-purple-900 px-6 py-2 rounded-full hover:bg-purple-800 transition duration-300">লগইন</a>
+      <a href="#form" id="trial-button"
+        class="text-black bg-yellow-400 px-6 py-2 rounded-full hover:bg-yellow-500 transition duration-300 ml-4">ফ্রি
+        ট্রায়াল নিন</a>
+    </div>
+
+    <div class="md:hidden">
+      <button id="mobile-menu-toggle" class="text-gray-800 focus:outline-none">
+        <i class="fa-solid fa-bars text-2xl cursor-pointer"></i>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" class="hidden bg-white shadow-lg py-4 px-8 md:hidden fixed top-16 w-full z-40">
+    <a href="#hero" class="block py-2 text-gray-800 hover:bg-gray-100 transition duration-300 rounded">হোম</a>
+    <a href="#pricing" class="block py-2 text-gray-800 hover:bg-gray-100 transition duration-300 rounded">প্যাকেজ
+      সমূহ</a>
+    <a href="#contact" class="block py-2 text-gray-800 hover:bg-gray-100 transition duration-300 rounded">যোগাযোগ</a>
+    <a href="#form" id="login-mobile"
+      class="block py-2 my-2 text-center text-white bg-purple-700 rounded-full hover:bg-purple-800 transition duration-300">লগইন</a>
+    <a href="#form" id="trial-mobile"
+      class="block py-2 my-2 text-center text-black bg-yellow-400 rounded-full hover:bg-yellow-500 transition duration-300">ফ্রি
+      ট্রায়াল নিন</a>
+  </div>
+
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="bg-white pt-12 pb-16">
+      <div class="container mx-auto px-4 md:px-8 flex flex-col md:flex-row items-center justify-between">
+        <div class="text-center md:text-left mb-8 md:mb-0 md:w-1/2">
+          <h1 class="text-4xl md:text-5xl font-bold section-title mb-4">
+            ডিজিটাল ব্যবসা হোক আরও স্মার্ট ও সহজ
+          </h1>
+          <p class="text-bangla-xl text-gray-700 mb-6">
+            স্মার্ট ক্যাশিয়ার ও স্টক ম্যানেজমেন্ট সফটওয়্যার
+          </p>
+          <button
+            class="bg-yellow-400 text-black px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition-colors">
+            ফ্রি ট্রায়াল নিন
+          </button>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+          <img src="./assets/background.png" alt="Hero Illustration" class="w-full h-auto rounded-lg" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-gray-50">
+      <div class="container mx-auto px-4 md:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+        <div
+          class="flex flex-col items-center shadow-lg p-6 rounded-xl bg-white hover:scale-105 transition-transform duration-300 hover:shadow-xl hover:bg-purple-100 ">
+          <i class="fa-solid fa-star text-4xl text-yellow-400 mb-2"></i>
+          <p class="text-2xl font-bold section-title">4.5+</p>
+          <p class="text-bangla-lg text-gray-600">রেটিং</p>
+        </div>
+        <div
+          class="flex flex-col items-center shadow-lg p-6 rounded-xl bg-white hover:scale-105 transition-transform duration-300 hover:shadow-xl hover:bg-purple-100 ">
+          <i class="fa-solid fa-users text-4xl text-yellow-400 mb-2"></i>
+          <p class="text-2xl font-bold section-title">1000+</p>
+          <p class="text-bangla-lg text-gray-600">সন্তুষ্ট গ্রাহক</p>
+        </div>
+        <div
+          class="flex flex-col items-center shadow-lg p-6 rounded-xl bg-white hover:scale-105 transition-transform duration-300 hover:shadow-xl hover:bg-purple-100 ">
+          <i class="fa-solid fa-mobile-alt text-4xl text-yellow-400 mb-2"></i>
+          <p class="text-2xl font-bold section-title">সকল ডিভাইসে</p>
+          <p class="text-bangla-lg text-gray-600">ব্যবহার উপযোগী</p>
+        </div>
+        <div
+          class="flex flex-col items-center shadow-lg p-6 rounded-xl bg-white hover:scale-105 transition-transform duration-300 hover:shadow-xl hover:bg-purple-100 ">
+          <i class="fa-solid fa-cloud text-4xl text-yellow-400 mb-2"></i>
+          <p class="text-2xl font-bold section-title">অনলাইন ভিত্তিক</p>
+          <p class="text-bangla-lg text-gray-600">সফটওয়্যার</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- branding section -->
+    <section class="py-12 bg-gray-100">
+      <h2 class="text-3xl font-bold text-center mb-8">Our Trusted Partners</h2>
+      <div class="relative w-full flex overflow-hidden">
+        <div class="flex animate-marquee whitespace-nowrap">
+          <img src="./assets/Logos/Airbnb_Logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 1">
+          <img src="./assets/Logos/cisco-logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 2">
+          <img src="./assets/Logos/EBay_logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 3">
+          <img src="./assets/Logos/Microsoft-Logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 4">
+          <img src="./assets/Logos/Uber_logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 5">
+
+          <img src="./assets/Logos/Airbnb_Logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 1">
+          <img src="./assets/Logos/cisco-logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 2">
+          <img src="./assets/Logos/EBay_logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 3">
+          <img src="./assets/Logos/Microsoft-Logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 4">
+          <img src="./assets/Logos/Uber_logo.png"
+            class="mx-4 h-12 hover:scale-105 transition-transform duration-300 hover:shadow-xl" alt="Brand 5">
+        </div>
+      </div>
+    </section>
+    <!-- Features Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4 md:px-8">
+        <!-- Feature 1 -->
+        <div class="flex flex-col md:flex-row items-center mb-16">
+          <div class="md:w-1/2 mb-8 md:mb-0 flex justify-center">
+            <img src="./assets/image1.png" alt="Feature 1 Illustration" class="w-full h-auto rounded-lg shadow-md" />
+          </div>
+          <div class="md:w-1/2 md:pl-12 text-center md:text-left">
+            <h3 class="text-2xl font-semibold section-title mb-2">
+              ক্যাশিয়ার ও স্টক ম্যানেজমেন্ট
+            </h3>
+            <p class="text-bangla-lg text-gray-700">
+              ব্যবসা প্রতিষ্ঠানকে আরও এক ধাপ এগিয়ে নিয়ে যেতে ডিজিক্যাশিয়ার
+              ব্যবহার করুন। এটি একটি শক্তিশালী সফটওয়্যার যা আপনার
+              প্রতিষ্ঠানের সকল লেনদেনকে আরও সহজ করে তুলবে।
+            </p>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="flex flex-col md:flex-row-reverse items-center mb-16">
+          <div class="md:w-1/2 mb-8 md:mb-0 flex justify-center">
+            <img src="./assets/image2.png" alt="Feature 2 Illustration" class="w-full h-auto rounded-lg shadow-md" />
+          </div>
+          <div class="md:w-1/2 md:pr-12 text-center md:text-right">
+            <h3 class="text-2xl font-semibold section-title mb-2">
+              স্মার্ট প্যাকেজসমূহ
+            </h3>
+            <p class="text-bangla-lg text-gray-700">
+              আপনার প্রতিষ্ঠানের ধরন এবং প্রয়োজন অনুযায়ী আমাদের রয়েছে
+              বিভিন্ন স্মার্ট প্যাকেজ। প্রতিটি প্যাকেজে রয়েছে বিশেষ সুবিধা যা
+              আপনার ব্যবসা প্রসারে সহায়তা করবে।
+            </p>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="flex flex-col md:flex-row items-center">
+          <div class="md:w-1/2 mb-8 md:mb-0 flex justify-center">
+            <img src="./assets/image3.png" alt="Feature 3 Illustration" class="w-full h-auto rounded-lg shadow-md" />
+          </div>
+          <div class="md:w-1/2 md:pl-12 text-center md:text-left">
+            <h3 class="text-2xl font-semibold section-title mb-2">
+              সম্পূর্ণ সুরক্ষা
+            </h3>
+            <p class="text-bangla-lg text-gray-700">
+              আপনার প্রতিষ্ঠানের ডেটা থাকবে সম্পূর্ণ সুরক্ষিত। আমরা আপনার
+              তথ্যের গোপনীয়তা রক্ষা করতে প্রতিশ্রুতিবদ্ধ।
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4 md:px-8 text-center">
+        <h2 class="text-3xl font-bold section-title mb-4">
+          আমাদের প্যাকেজ সমূহ
+        </h2>
+        <p class="text-bangla-xl text-gray-600 mb-12">
+          আপনার প্রতিষ্ঠানের জন্য সেরা প্যাকেজটি বেছে নিন।
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Basic Plan -->
+          <div class="pricing-card bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">বেসিক</h3>
+            <p class="text-sm text-gray-500 mb-4">প্রাথমিক ব্যবসার জন্য</p>
+            <div class="text-3xl font-bold section-title mb-4">
+              ৳ ৫৯৯<span class="text-sm font-normal text-gray-500">/মাস</span>
+            </div>
+            <ul class="text-left text-gray-700 space-y-2 mb-6 text-bangla-lg">
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>৳ ২০০০০
+                পর্যন্ত লেনদেন
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>স্টক
+                ম্যানেজমেন্ট
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>কাস্টমার
+                ম্যানেজমেন্ট
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>আনলিমিটেড
+                প্রোডাক্ট
+              </li>
+            </ul>
+            <button
+              class="bg-purple-700 text-white w-full py-3 rounded-full font-semibold hover:bg-purple-800 transition">
+              শুরু করুন
+            </button>
+          </div>
+
+          <!-- Premium Plan -->
+          <div class="pricing-card bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">প্রিমিয়াম</h3>
+            <p class="text-sm text-gray-500 mb-4">মাঝারি ব্যবসার জন্য</p>
+            <div class="text-3xl font-bold section-title mb-4">
+              ৳ ৯৯৯<span class="text-sm font-normal text-gray-500">/মাস</span>
+            </div>
+            <ul class="text-left text-gray-700 space-y-2 mb-6 text-bangla-lg">
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>৳ ১০০০০০
+                পর্যন্ত লেনদেন
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>রিপোর্ট
+                জেনারেশন
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>কাস্টমার
+                ও সাপ্লাইয়ার ম্যানেজমেন্ট
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>আনলিমিটেড
+                প্রোডাক্ট
+              </li>
+            </ul>
+            <button
+              class="bg-purple-700 text-white w-full py-3 rounded-full font-semibold hover:bg-purple-800 transition">
+              শুরু করুন
+            </button>
+          </div>
+
+          <!-- Enterprise Plan -->
+          <div class="pricing-card bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">এন্টারপ্রাইজ</h3>
+            <p class="text-sm text-gray-500 mb-4">বড় ব্যবসার জন্য</p>
+            <div class="text-3xl font-bold section-title mb-4">
+              ৳ ১৯৯৯<span class="text-sm font-normal text-gray-500">/মাস</span>
+            </div>
+            <ul class="text-left text-gray-700 space-y-2 mb-6 text-bangla-lg">
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>আনলিমিটেড
+                লেনদেন
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>কাস্টম
+                রিপোর্ট
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>একাধিক
+                ব্রাঞ্চ ম্যানেজমেন্ট
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>আনলিমিটেড
+                প্রোডাক্ট
+              </li>
+            </ul>
+            <button
+              class="bg-purple-700 text-white w-full py-3 rounded-full font-semibold hover:bg-purple-800 transition">
+              শুরু করুন
+            </button>
+          </div>
+
+          <!-- Custom Plan -->
+          <div class="pricing-card bg-white p-8 rounded-xl shadow-lg">
+            <h3 class="text-xl font-bold text-gray-800 mb-2">কাস্টম</h3>
+            <p class="text-sm text-gray-500 mb-4">আপনার প্রয়োজন অনুযায়ী</p>
+            <div class="text-3xl font-bold section-title mb-4">
+              যোগাযোগ করুন
+            </div>
+            <ul class="text-left text-gray-700 space-y-2 mb-6 text-bangla-lg">
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>আপনার
+                চাহিদা অনুযায়ী
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>বিশেষ
+                সুবিধা
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>২৪/৭
+                সাপোর্ট
+              </li>
+              <li>
+                <i class="fa-solid fa-check text-green-500 mr-2"></i>আনলিমিটেড
+                প্রোডাক্ট
+              </li>
+            </ul>
+            <button
+              class="bg-purple-700 text-white w-full py-3 rounded-full font-semibold hover:bg-purple-800 transition">
+              যোগাযোগ করুন
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-16">
+      <div class="container mx-auto px-4 md:px-8 text-center">
+        <h2 class="text-3xl font-bold section-title mb-4">
+          আমাদের সম্পর্কে গ্রাহকরা কী বলেন
+        </h2>
+        <p class="text-bangla-xl text-gray-600 mb-12">
+          আমাদের কিছু গ্রাহকের মতামত
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Testimonial Card 1 -->
+          <div
+            class="bg-white p-8 rounded-lg shadow-lg cursor-pointer hover:scale-105 transition-transform duration-300 hover:shadow-xl hover:bg-purple-100 ">
+            <div class="flex items-center justify-center mb-4">
+              <img src="./assets/human/a.jpeg" alt="Profile 1" class="rounded-full mr-4 h-12 w-12 object-cover" />
+              <div>
+                <h4 class="font-semibold text-gray-800">মারিয়া আক্তার</h4>
+                <p class="text-sm text-gray-500">ব্যবসা</p>
+              </div>
+            </div>
+            <p class="text-bangla-lg text-gray-700 italic">
+              "রেহান আজিমের মাধ্যমে আমার ব্যবসা পরিচালনা অনেক সহজ হয়েছে।
+              এটি সময় এবং খরচ দুটোই বাঁচিয়েছে।"
+            </p>
+          </div>
+          <!-- Testimonial Card 2 -->
+          <div
+            class="bg-white p-8 rounded-lg shadow-lg cursor-pointer hover:scale-105 transition-transform duration-300 hover:shadow-xl hover:bg-purple-100 ">
+            <div class="flex items-center justify-center mb-4">
+              <img src="./assets/human/b.jpg" alt="Profile 2" class="rounded-full mr-4 h-12 w-12 object-cover" />
+              <div>
+                <h4 class="font-semibold text-gray-800">আসলাম শেখ</h4>
+                <p class="text-sm text-gray-500">ব্যবসা</p>
+              </div>
+            </div>
+            <p class="text-bangla-lg text-gray-700 italic">
+              "এই সফটওয়্যারটি খুবই ব্যবহার উপযোগী এবং এর সাপোর্ট টিম অত্যন্ত
+              সহায়ক।"
+            </p>
+          </div>
+          <!-- Testimonial Card 3 -->
+          <div
+            class="bg-white p-8 rounded-lg shadow-lg cursor-pointer  hover:scale-105 transition-transform duration-300 hover:shadow-xl hover:bg-purple-100 ">
+            <div class="flex items-center justify-center mb-4">
+              <img src="./assets/human/c.jpeg" alt="Profile 3" class="rounded-full mr-4 h-12 w-12 object-cover" />
+              <div>
+                <h4 class="font-semibold text-gray-800">সাদিয়া ইসলাম</h4>
+                <p class="text-sm text-gray-500">ব্যবসা</p>
+              </div>
+            </div>
+            <p class="text-bangla-lg text-gray-700 italic">
+              "আমার দোকানের সব হিসাব এখন এক ক্লিকেই পেয়ে যাই। স্টক
+              ম্যানেজমেন্ট ফিচারটি অসাধারণ।"
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ফর্ম সেকশন -->
+
+    <section id="form" class="bg-white py-12 md:py-16">
+      <div class="container mx-auto px-4 md:px-8 text-center">
+        <h2 class="text-3xl font-bold mb-4">
+          আমাদের প্রতিনিধির নিকট থেকে সফটওয়্যারটি
+        </h2>
+        <p class="text-xl text-gray-600 mb-12">
+          বুঝে নেওয়ার জন্য নিচের ফর্মটি পূরণ করুন
+        </p>
+        <div
+          class="flex flex-col lg:flex-row items-center bg-gray-100 p-8 rounded-lg shadow-lg max-w-6xl mx-auto my-12">
+          <div class="w-full lg:w-1/2 mb-6 lg:mb-0 lg:mr-8">
+            <img src="./assets/bg.png" alt="Placeholder" class="rounded-lg w-full h-auto">
+          </div>
+
+          <div class="w-full lg:w-1/2 p-6 bg-white rounded-lg shadow-md">
+            <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">
+              ফর্ম পূরণ করুন
+            </h2>
+            <form action="#" method="POST">
+              <div class="mb-4">
+                <label for="name" class="block text-gray-700 font-semibold mb-2">আপনার নাম</label>
+                <input type="text" id="name" name="name"
+                  class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  placeholder="আপনার পুরো নাম লিখুন" required>
+              </div>
+              <div class="mb-4">
+                <label for="phone" class="block text-gray-700 font-semibold mb-2">আপনার ফোন নম্বর</label>
+                <input type="tel" id="phone" name="phone"
+                  class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  placeholder="আপনার সক্রিয় ফোন নম্বর লিখুন" required>
+              </div>
+              <div class="mb-6">
+                <label for="email" class="block text-gray-700 font-semibold mb-2">আপনার ইমেইল (ঐচ্ছিক)</label>
+                <input type="email" id="email" name="email"
+                  class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  placeholder="আপনার ইমেইল ঠিকানা লিখুন">
+              </div>
+              <div class="flex items-center justify-center">
+                <button type="submit"
+                  class="w-full bg-blue-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-700 transition duration-300 ease-in-out">
+                  ফর্মটি জমা দিন
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-white py-12">
+    <div class="container mx-auto px-4 md:px-8">
+      <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+        <div class="logo mb-4 md:mb-0">
+          <img src="./assets/logo.png" alt="logo" style="height: 70px; width: auto;" />
+        </div>
+        <div class="flex space-x-4 text-2xl text-gray-600">
+          <a href="#" class="hover:text-purple-700 transition"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="hover:text-purple-700 transition"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="hover:text-purple-700 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="hover:text-purple-700 transition"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-bangla-lg">
+        <div>
+          <h5 class="font-bold section-title mb-4">প্যাকেজ</h5>
+          <ul class="space-y-2 footer-link">
+            <li><a href="#">বেসিক</a></li>
+            <li><a href="#">প্রিমিয়াম</a></li>
+            <li><a href="#">এন্টারপ্রাইজ</a></li>
+            <li><a href="#">কাস্টম</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold section-title mb-4">ফিচার</h5>
+          <ul class="space-y-2 footer-link">
+            <li><a href="#">ক্যাশিয়ার</a></li>
+            <li><a href="#">স্টক ম্যানেজমেন্ট</a></li>
+            <li><a href="#">রিপোর্ট</a></li>
+            <li><a href="#">কাস্টমার</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold section-title mb-4">যোগাযোগ</h5>
+          <ul class="space-y-2 footer-link">
+            <li>
+              <a href="#"><i class="fa-solid fa-envelope mr-2"></i>info@dizicashier.com</a>
+            </li>
+            <li>
+              <a href="#"><i class="fa-solid fa-phone mr-2"></i>+880 1712 345678</a>
+            </li>
+            <li>
+              <a href="#"><i class="fa-solid fa-location-dot mr-2"></i>ঢাকা,
+                বাংলাদেশ</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-bold section-title mb-4">লিংক</h5>
+          <ul class="space-y-2 footer-link">
+            <li><a href="#">শর্তাবলী</a></li>
+            <li><a href="#">গোপনীয়তা নীতি</a></li>
+            <li><a href="#">যোগাযোগ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center text-sm text-gray-500 pt-8 mt-8 border-t border-gray-200">
+        &copy; ২০২৪ ডিজিক্যাশিয়ার. সর্বস্বত্ব সংরক্ষিত।
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

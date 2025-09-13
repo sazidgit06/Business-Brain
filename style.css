@@ -1,0 +1,139 @@
+
+:root {
+        --dark-purple:#3d365c;
+        --light-dark-purple:#7c4585;
+        --purple:#c95792;
+        --yellow:#f8b55f;
+        --black:#0d010f;
+        --white:#ece3e8;
+      }
+
+/*       
+        /* User's provided navbar CSS 
+        .humberger{
+            display: none;
+        }
+        .humberger i{
+            font-size: 30px;
+            color: var(--dark-purple);
+            cursor: pointer;
+        }
+        .humberger a{
+            display: block;
+            text-decoration: none;
+            color: var(--dark-purple);
+            padding: 10px 16px;
+            transition: 0.3s;
+            font-weight: 500;
+            font-size: 18px;
+        }
+        .humberger a:hover{
+            color: var(--purple);
+            border-bottom: 1px solid var(--purple);
+            transition: 0.3s;
+        }
+        .humberger button{
+            display: block;
+            padding: 9px 25px;
+            margin: 10px 0;
+            background-color: var(--dark-purple);
+            color: var(--white);
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 400;
+            transition: 0.3s;
+        }
+        .humberger #login{
+            background-color: var(--dark-purple);
+            color: var(--white);
+        }
+        .humberger #trial{
+            background-color: var(--yellow);
+            color: var(--black);
+        }
+        .humberger #login:hover{
+            background-color: var(--purple);
+            color: var(--white);
+            transition: 0.3s;
+        }
+        .humberger #trial:hover{
+            background-color: var(--light-dark-purple);
+            color: var(--white);
+            transition: 0.3s;
+        }
+
+        /* responsive navbar styles 
+        @media screen and (max-width: 768px) {
+            nav a, nav button {
+                display: none;
+            }
+            .humberger{
+                display: block;
+            }
+            .humberger i{
+                display: block;
+            }
+            .humberger a, .humberger button{
+                display: block;
+            }
+            nav{
+                padding: 5px 20px;
+            }
+            .nav1{
+                padding: 14px 20px;
+            }
+        } */
+        
+        /* Custom styles for the rest of the website */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+        }
+        .section-title {
+            color: var(--dark-purple);
+        }
+        .pricing-card {
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .pricing-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .footer-link a {
+            color: #666;
+            transition: color 0.3s;
+        }
+        .footer-link a:hover {
+            color: var(--dark-purple);
+        }
+        .text-bangla-lg {
+            font-size: 1.125rem;
+            line-height: 1.75rem;
+        }
+        .text-bangla-xl {
+            font-size: 1.25rem;
+            line-height: 1.75rem;
+        }
+
+
+         @keyframes marquee {
+            0% {
+                transform: translateX(-100%);
+
+            }
+            100% {
+                transform: translateX(100%);
+
+            }
+        }
+        .animate-marquee {
+            animation: marquee 30s linear infinite;
+        }
