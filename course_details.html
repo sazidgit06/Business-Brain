@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details - 10 Minute School</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00A651',
+                        secondary: '#333333',
+                        accent: '#4ECDC4',
+                        dark: '#1E293B',
+                        light: '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(120deg, #2D4BDE 0%, #4ECDC4 100%);
+        }
+        
+        .course-card {
+            transition: transform 0.3s ease;
+        }
+        
+        .course-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .progress-bar {
+            transition: width 1s ease-in-out;
+        }
+        
+        .tab-content {
+            display: none;
+        }
+        
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-2 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="index.html">
+                    <img src="assets/logo.png" alt="10 Minute School" class="h-12">
+                </a>
+            </div>
+            
+            <nav class="hidden md:flex space-x-6">
+                <a href="dizi.html" class="text-gray-600 hover:text-primary font-medium">Dizi</a>
+                <a href="edu.html" class="text-gray-600 hover:text-primary font-medium">Education</a>
+                <a href="course.html" class="text-gray-600 hover:text-primary font-medium">Course</a>
+            </nav>
+            
+            <div class="flex items-center space-x-4">
+                <button class="hidden md:block bg-primary text-white px-4 py-2 rounded-md font-medium hover:bg-green-700 transition">
+                    Sign up
+                </button>
+                <button class="md:hidden text-dark">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Course Banner Section -->
+    <section class="bg-gray-100 py-8">
+        <div class="container mx-auto px-4">
+            <h1 class="text-3xl font-bold text-gray-800 mb-4">সাদা পৃষ্ঠায় Spoken English</h1>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="md:col-span-2">
+                    <div class="aspect-w-16 aspect-h-9">
+                        <img src="assets/image1.png" alt="Course Banner" class="w-full h-auto rounded-lg shadow-md">
+                    </div>
+                    <div class="mt-6 bg-white p-6 rounded-lg shadow-md">
+                        <h2 class="text-xl font-semibold mb-4">Course Overview</h2>
+                        <p class="text-gray-600">This comprehensive course will help you master spoken English through structured lessons, practical exercises, and real-world examples.</p>
+                    </div>
+                </div>
+                <div class="md:col-span-1">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-4">Course Features</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <i class="fas fa-clock text-primary mr-3"></i>
+                                <span>Duration: 12 weeks</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-video text-primary mr-3"></i>
+                                <span>48 Video Lessons</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-tasks text-primary mr-3"></i>
+                                <span>24 Practice Sessions</span>
+                            </div>
+                        </div>
+                        <div class="mt-6">
+                            <div class="text-3xl font-bold text-primary mb-2">৳ 1,999</div>
+                            <button class="w-full bg-primary text-white py-2 rounded-md font-medium hover:bg-green-700 transition">
+                                Enroll Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-4">
+                    <div class="text-3xl md:text-4xl font-bold text-primary">50+</div>
+                    <div class="text-gray-600">Lessons</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl md:text-4xl font-bold text-primary">20+</div>
+                    <div class="text-gray-600">Hours Content</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl md:text-4xl font-bold text-primary">100%</div>
+                    <div class="text-gray-600">Online</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl md:text-4xl font-bold text-primary">Lifetime</div>
+                    <div class="text-gray-600">Access</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Content -->
+    <section class="py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2">
+                    <div class="bg-white rounded-lg shadow-md p-6 mb-8">
+                        <h2 class="text-2xl font-bold mb-6">Course Content</h2>
+                        <div class="space-y-4">
+                            <!-- Module 1 -->
+                            <div class="border rounded-lg p-4">
+                                <div class="flex justify-between items-center mb-4">
+                                    <h3 class="text-lg font-semibold">Module 1: Introduction to Spoken English</h3>
+                                    <span class="text-sm text-gray-500">4 lessons</span>
+                                </div>
+                                <ul class="space-y-3">
+                                    <li class="flex items-center">
+                                        <i class="fas fa-play-circle text-primary mr-3"></i>
+                                        <span>Basic Pronunciation Rules</span>
+                                    </li>
+                                    <li class="flex items-center">
+                                        <i class="fas fa-play-circle text-primary mr-3"></i>
+                                        <span>Common Expressions</span>
+                                    </li>
+                                </ul>
+                            </div>
+
+                    <div class="bg-white rounded-xl shadow-md p-6 mb-8">
+                        <h2 class="text-2xl font-bold mb-4 text-dark">What You'll Learn</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>Basic to advanced English grammar</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>Vocabulary building techniques</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>Pronunciation and accent training</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>Conversation practice with native examples</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>Interview preparation in English</span>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-accent mt-1 mr-3"></i>
+                                <span>Public speaking and presentation skills</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-md p-6">
+                        <h2 class="text-2xl font-bold mb-4 text-dark">Course Curriculum</h2>
+                        <div class="space-y-4">
+                            <div class="border-l-4 border-primary pl-4">
+                                <h3 class="text-lg font-semibold text-dark">Module 1: Foundations of English</h3>
+                                <ul class="list-disc pl-6 text-gray-700">
+                                    <li>Introduction to English grammar</li>
+                                    <li>Basic sentence structures</li>
+                                    <li>Common phrases for daily use</li>
+                                    <li>5 Lessons, 2 Hours</li>
+                                </ul>
+                            </div>
+                            <div class="border-l-4 border-primary pl-4">
+                                <h3 class="text-lg font-semibold text-dark">Module 2: Building Vocabulary</h3>
+                                <ul class="list-disc pl-6 text-gray-700">
+                                    <li>Essential vocabulary for conversations</li>
+                                    <li>Context-based word learning</li>
+                                    <li>Idioms and expressions</li>
+                                    <li>8 Lessons, 3 Hours</li>
+                                </ul>
+                            </div>
+                            <div class="border-l-4 border-primary pl-4">
+                                <h3 class="text-lg font-semibold text-dark">Module 3: Pronunciation Mastery</h3>
+                                <ul class="list-disc pl-6 text-gray-700">
+                                    <li>Phonetics and sound patterns</li>
+                                    <li>Stress and intonation</li>
+                                    <li>Reducing accent barriers</li>
+                                    <li>7 Lessons, 2.5 Hours</li>
+                                </ul>
+                            </div>
+                            <div class="border-l-4 border-primary pl-4">
+                                <h3 class="text-lg font-semibold text-dark">Module 4: Conversational English</h3>
+                                <ul class="list-disc pl-6 text-gray-700">
+                                    <li>Role-playing real-life scenarios</li>
+                                    <li>Group discussion techniques</li>
+                                    <li>Handling Q&A sessions</li>
+                                    <li>10 Lessons, 4 Hours</li>
+                                </ul>
+                            </div>
+                            <div class="border-l-4 border-primary pl-4">
+                                <h3 class="text-lg font-semibold text-dark">Module 5: Professional Communication</h3>
+                                <ul class="list-disc pl-6 text-gray-700">
+                                    <li>Job interview preparation</li>
+                                    <li>Writing emails and reports</li>
+                                    <li>Presentation skills</li>
+                                    <li>8 Lessons, 3.5 Hours</li>
+                                </ul>
+                            </div>
+                            <div class="border-l-4 border-primary pl-4">
+                                <h3 class="text-lg font-semibold text-dark">Module 6: Capstone Project</h3>
+                                <ul class="list-disc pl-6 text-gray-700">
+                                    <li>Final presentation</li>
+                                    <li>Mock interviews</li>
+                                    <li>Certification assessment</li>
+                                    <li>5 Lessons, 2 Hours</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-4/12 px-4">
+                    <div class="mb-8">
+                        <h3 class="text-xl font-bold mb-4 text-dark">Course Demo</h3>
+                        <video controls class="w-full rounded-lg shadow-md">
+                            <source src="https://10minuteschool.com/assets/videos/demo/spoken-english-demo.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-md p-6 sticky top-24">
+                        <h3 class="text-xl font-bold mb-4 text-dark">Course Features</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center mr-3">
+                                    <i class="fas fa-play-circle text-primary"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">50+ Video Lessons</div>
+                                    <div class="text-sm text-gray-500">Pre-recorded videos</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-green-100 flex items-center justify-center mr-3">
+                                    <i class="fas fa-file-alt text-accent"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">20+ Practice Exercises</div>
+                                    <div class="text-sm text-gray-500">With answer keys</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-purple-100 flex items-center justify-center mr-3">
+                                    <i class="fas fa-infinity text-purple-500"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">Lifetime Access</div>
+                                    <div class="text-sm text-gray-500">Learn at your own pace</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-yellow-100 flex items-center justify-center mr-3">
+                                    <i class="fas fa-mobile-alt text-yellow-500"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">Mobile Access</div>
+                                    <div class="text-sm text-gray-500">Learn on any device</div>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 rounded-full bg-red-100 flex items-center justify-center mr-3">
+                                    <i class="fas fa-certificate text-red-500"></i>
+                                </div>
+                                <div>
+                                    <div class="font-medium">Certificate</div>
+                                    <div class="text-sm text-gray-500">After completion</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-2xl font-bold text-primary">৳ 1,499</span>
+                                <span class="line-through text-gray-500">৳ 3,000</span>
+                            </div>
+                            <div class="text-green-600 font-medium mb-4">50% discount ending in 2 days!</div>
+                            <button class="w-full bg-primary text-white py-3 rounded-lg font-bold text-lg hover:bg-blue-700 transition mb-3">
+                                Enroll Now
+                            </button>
+                            <button class="w-full border border-primary text-primary py-3 rounded-lg font-bold text-lg hover:bg-blue-50 transition">
+                                Add to Wishlist
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark">What Our Students Say</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "This course changed my life! I was always hesitant to speak English, but after completing this course, I can confidently communicate with international clients."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Student" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-bold">Tasnim Rahman</div>
+                            <div class="text-gray-500">Marketing Executive</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "The teaching method is amazing. The instructors break down complex topics into simple concepts. My pronunciation improved dramatically within just a few weeks."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Student" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-bold">Rafiq Islam</div>
+                            <div class="text-gray-500">University Student</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-xl shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">
+                        "I tried many English courses before, but this one is different. The practical approach and real-life examples made learning enjoyable and effective."
+                    </p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Student" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-bold">Nusrat Jahan</div>
+                            <div class="text-gray-500">Banker</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-dark">Frequently Asked Questions</h2>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white rounded-xl shadow-md mb-4 overflow-hidden">
+                    <button class="faq-btn w-full flex justify-between items-center p-6 text-left font-medium text-lg">
+                        <span>Who is this course for?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        This course is designed for Bangladeshi learners of all levels who want to improve their English speaking skills. Whether you're a beginner or intermediate speaker, this course will help you become more confident and fluent in English.
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md mb-4 overflow-hidden">
+                    <button class="faq-btn w-full flex justify-between items-center p-6 text-left font-medium text-lg">
+                        <span>How long will I have access to the course?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        You will have lifetime access to all course materials after enrollment. You can learn at your own pace and revisit the content anytime you want.
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md mb-4 overflow-hidden">
+                    <button class="faq-btn w-full flex justify-between items-center p-6 text-left font-medium text-lg">
+                        <span>Will I get a certificate after completion?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        Yes, you will receive a digital certificate of completion after finishing all modules and passing the final assessment.
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-md mb-4 overflow-hidden">
+                    <button class="faq-btn w-full flex justify-between items-center p-6 text-left font-medium text-lg">
+                        <span>What if I don't like the course?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content px-6 pb-6 hidden">
+                        We offer a 7-day money-back guarantee. If you're not satisfied with the course, you can request a full refund within 7 days of purchase.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <img src="https://10minuteschool.com/assets/images/10ms_logo_light.png" alt="10 Minute School" class="h-10 mb-4">
+                    <p class="text-gray-400">
+                        Bangladesh's largest online learning platform
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Products</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Academic</a></li>
+                        <li><a href="#" class="hover:text-white">Skills</a></li>
+                        <li><a href="#" class="hover:text-white">Live Class</a></li>
+                        <li><a href="#" class="hover:text-white">Book Solution</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Company</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" class="hover:text-white">Careers</a></li>
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-primary">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-blue-400">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-accent">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-red-500">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-400">
+                        Download our mobile app
+                    </p>
+                    <div class="flex space-x-2 mt-2">
+                        <a href="#"><img src="https://10minuteschool.com/assets/images/app-store.png" alt="App Store" class="h-10"></a>
+                        <a href="#"><img src="https://10minuteschool.com/assets/images/google-play.png" alt="Google Play" class="h-10"></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>© 2023 10 Minute School. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ toggle functionality
+        document.querySelectorAll('.faq-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Toggle current item
+                content.classList.toggle('hidden');
+                icon.classList.toggle('fa-chevron-down');
+                icon.classList.toggle('fa-chevron-up');
+                
+                // Close other items
+                document.querySelectorAll('.faq-btn').forEach(otherButton => {
+                    if (otherButton !== button) {
+                        const otherContent = otherButton.nextElementSibling;
+                        const otherIcon = otherButton.querySelector('i');
+                        
+                        otherContent.classList.add('hidden');
+                        otherIcon.classList.add('fa-chevron-down');
+                        otherIcon.classList.remove('fa-chevron-up');
+                    }
+                });
+            });
+        });
+
+        // Simple counter animation for stats
+        function animateCounter(el, target) {
+            let count = 0;
+            const duration = 2000;
+            const increment = target / (duration / 16);
+            
+            function updateCounter() {
+                if (count < target) {
+                    count += increment;
+                    el.textContent = Math.round(count) + '+';
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    el.textContent = target + '+';
+                }
+            }
+            
+            updateCounter();
+        }
+
+        // Start counter animation when stats come into view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const stats = entry.target.querySelectorAll('.text-3xl');
+                    animateCounter(stats[0], 50);
+                    animateCounter(stats[1], 20);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        observer.observe(document.querySelector('.grid.grid-cols-2'));
+    </script>
+</body>
+</html>
